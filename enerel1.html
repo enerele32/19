@@ -1,0 +1,27 @@
+<html>
+<head>
+<style>
+    body{ background-color:aliceblue;}
+a{ text-decoration: none; color: rgb(123, 0, 255);}
+</style>
+</head>
+<body>
+    <input type="number" id="too"/>
+    <button onclick="n()">bodoh</button>
+    <p id="u"></p>
+    <script>
+        function n(){
+            let n = Number(document.getElementById("too").value);
+            let i = 1, s = 0;
+            while(i <= n){
+                if(i % 4 === 0){
+                    s += i;
+                }
+                i++;
+            }
+            document.getElementById("u").innerHTML = s;
+        }
+    </script>
+    <a href="enerel2.html">holboos</a>
+</body>
+</html>
